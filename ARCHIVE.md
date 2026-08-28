@@ -1,0 +1,35 @@
+# Archive record
+
+This repository is author-controlled: it can be force-pushed, rewritten, or
+deleted. It therefore does not by itself satisfy the condition the paper states.
+The author-independent copy is the Software Heritage archive below, which the
+author cannot alter or remove.
+
+## Software Heritage
+
+Save request **2456403**, submitted 2026-08-28T19:44:50Z, ingested
+2026-08-28T19:46:54Z, `visit_status: full`.
+
+| Object | SWHID |
+|---|---|
+| Snapshot | `swh:1:snp:43237ad7266e7f115b054b6c0fdafd503d1f178b` |
+| Revision | `swh:1:rev:4d40729f99e99d06444b68c0dd47a4b9c8aede89` |
+| Directory | `swh:1:dir:dbabb977562e1331844f78706323c4528e2244d6` |
+
+Origin: `https://github.com/rashidazarang/refusability-audit-record`
+
+Browse: <https://archive.softwareheritage.org/swh:1:dir:dbabb977562e1331844f78706323c4528e2244d6/>
+
+## What the archive pins, and what it does not
+
+The directory SWHID pins the content of the initial commit — five drafts, the
+three rounds' prompts, frozen criteria, dispositions, ledgers, sweeps, session
+exports, the sealed builder disclosure, and the withheld expectation file. It is
+a cryptographic hash of that tree; any alteration produces a different SWHID.
+
+It does not pin this file, which was added afterwards, nor any later draft. A
+second archival request was submitted after this file was committed; the
+snapshot SWHID above is the one to cite for the audit record as audited.
+
+`MANIFEST.sha256` independently pins every file, and the README's section
+"What this record cannot show" states the record's own limits.
