@@ -20,6 +20,14 @@ Origin: `https://github.com/rashidazarang/refusability-audit-record`
 
 Browse: <https://archive.softwareheritage.org/swh:1:dir:dbabb977562e1331844f78706323c4528e2244d6/>
 
+## Later archivals
+
+| Round added | Request | Snapshot |
+|---|---|---|
+| rounds 1–3, drafts v1–v5 | 2456403 | `swh:1:snp:43237ad7266e7f115b054b6c0fdafd503d1f178b` |
+| + this archive record | 2456404 | `swh:1:snp:7376a986a0bea406398c7d772455b24f126fd7ef` |
+| + round 4, drafts v6–v8 | see below | recorded on ingestion |
+
 ## What the archive pins, and what it does not
 
 The directory SWHID pins the content of the initial commit — five drafts, the
