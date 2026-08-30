@@ -1,8 +1,16 @@
 65a9840c6d3a93e6d7a56711fccf08048e0c8446da67e4bbded45090e5104ca9  ./ARCHIVE.md
 e13adb05842f67da92dedfe3a4bbb65ea2cee4e2dae38034ebae4e539bfdf0bf  ./CORPUS-READ-2026-08-28.md
 dcfc40ea4a58129955ea21b494a5e1b96da5e11d0b0ef14b50cd78b3c12cc537  ./LICENSE
-0623fb7b365088601b34ab787b60b4b784fa16546ebe0eb2a43e5bbf5b8bcb42  ./README.md
+312592692a9fc094705a56813931afe962ae516fcf523365b2fa4c4ccfa81f85  ./README.md
 0109b079f0b5dcb612659e985fe70bbbbbd19e0c62a795041ffbe406feb3fe6b  ./VERIFICATION-2026-08-28.md
+04604c6dc514b545949a8300a3c04388b1d04cbd07cbcc9cbd54783658c28fea  ./control-run/CONTROL-DESIGN.md
+ef7ff61e96478983bb3631445dacbe0b792dcffd134525466fd200a7d63fdd6d  ./control-run/CRITERIA-CONTROL.md
+c17a0502f74ed021ad51a7c3fcf83be36567bd6e7308f32abd2b2d000e896da0  ./control-run/PROMPT-CONTROL.md
+5c633db239ee04902ab39066608e8df88c1a21cc9118c3511835cd4f43a5a063  ./control-run/README.md
+1f07104141b98360b988ec3397f4f65010b12ff0278036e5546fa00b2b1c6859  ./control-run/returns/STANDING-CONTROL-2026-08-30.md
+201e6e84f7b8ff7fb00d0f5a19ea56593cbb075bfe0f9eea98cca047d9b06eb7  ./control-run/returns/conversation-export-control-2026-08-30.json
+e14adec11a4154889df92cf9c59aa1e8c3e6aab8abde1d8a2077b8ed2b013a24  ./control-run/returns/disposition-control-2026-08-29.md
+7cef3f78dde2d53c6a0c0ccd6ab4418e8698135f3a766504d005f3e768f85eea  ./control-run/returns/ledger-control.csv
 f7ec0205f8ca1d8362fc743e720cf3263acc7c4141dc34c18444fa9171a76b09  ./drafts/draft-v1.md
 1f3f7be3fc65516dfed8957adbd7991d47ae0963897d03fd18677310cf8cc833  ./drafts/draft-v2.md
 977c889bc500ccfc7ebb9c970e4a8bd3c384e59a6835b4a84afa3d18574202ff  ./drafts/draft-v3.md
@@ -11,6 +19,7 @@ f7ec0205f8ca1d8362fc743e720cf3263acc7c4141dc34c18444fa9171a76b09  ./drafts/draft
 baf29288843c38affee89a99bbaa1a227f4d9c63496ab7680efb12973365891a  ./drafts/draft-v6.md
 2a7c6219be73a5f1cb5501c3f09a575c4bd9eafbd6921214565eaaf23304b13f  ./drafts/draft-v7.md
 498108eb8dfc8abf3027485629ebe7caa62325848845ed8dde8e2ed631736a1e  ./drafts/draft-v8.md
+33fc6fd61799405f3e37159838642fc7b3f4d09d1435c9843e9a1ec00fe98902  ./drafts/draft-v9.md
 f1664b69c0dbd52f378ecf66a7051eda1c3a6e03285112fa75d7b5e889268fd3  ./rounds/round-1/PRE-COMMITMENT.md
 b6b70314f52251a817a4ffd55b962c2abf213a422040827d9870a12d8a21ef40  ./rounds/round-1/PROMPT.md
 93a4684df99bac1c06767734eb73d34fb9f3dd508ff3ae8f158ae192cbbbbd66  ./rounds/round-1/README.md

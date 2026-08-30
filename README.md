@@ -19,8 +19,18 @@ author does control.
 | 2 | Q1–Q10, frozen 2026-08-28 | **One of three novelty claims struck.** The "informational reading of precommitment" was already in two papers the draft cited. A defect no criterion anticipated was found by the auditor exceeding the list: the formalism was satisfied by a machine that refuses everything. |
 | 3 | R1–R12, frozen 2026-08-28 | **Two of three remaining claims struck.** Both survivors of round 2 were occupied — by Rubin (2020) and Lakens (2019), and by ordinary sensitivity/specificity. A fifth route to an always-agreeing arrangement was found. One clause survived. |
 
-Five drafts are in `drafts/`. The first two are withdrawn and are kept here
+Nine drafts are in `drafts/`. The first two are withdrawn and are kept here
 because a record of successes only is not an incomplete record.
+
+## The control run (act 10)
+
+The arrangement was finally run against a paper believed sound, blind, with
+thresholds fixed in advance. It fired on 10 of 11 rows (91%) against a 97%
+baseline on this project's own drafts. The pre-registered reading of that band is
+that **the arrangement does not discriminate**: whether a round narrows a paper is
+close to uninformative about the paper. The design, the criteria, the return and
+the standing record are in `control-run/`, including a disclosed arithmetic error
+in the frozen pre-registration.
 
 ## Layout
 
