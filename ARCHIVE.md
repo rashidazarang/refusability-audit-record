@@ -27,6 +27,7 @@ Browse: <https://archive.softwareheritage.org/swh:1:dir:dbabb977562e1331844f7870
 | rounds 1–3, drafts v1–v5 | 2456403 | `swh:1:snp:43237ad7266e7f115b054b6c0fdafd503d1f178b` |
 | + this archive record | 2456404 | `swh:1:snp:7376a986a0bea406398c7d772455b24f126fd7ef` |
 | + round 4, drafts v6–v8 | 2457080 | `swh:1:snp:63aab98b6061ebb410a1b1929f7e18d2f9cb19e5` (ingested 2026-08-29, `visit_status: full`) |
+| + control run (act 10), draft v9 | 2458822 | `swh:1:snp:30e2d9578980e12ae9daff5a6e5d2dc82e2efacb` (ingested 2026-08-30, `visit_status: full`) |
 
 ## What the archive pins, and what it does not
 
