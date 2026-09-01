@@ -13,6 +13,7 @@ e14adec11a4154889df92cf9c59aa1e8c3e6aab8abde1d8a2077b8ed2b013a24  ./control-run/
 7cef3f78dde2d53c6a0c0ccd6ab4418e8698135f3a766504d005f3e768f85eea  ./control-run/returns/ledger-control.csv
 f7ec0205f8ca1d8362fc743e720cf3263acc7c4141dc34c18444fa9171a76b09  ./drafts/draft-v1.md
 ce1a5e4bee53ff42337bec3c923133c2a3196afa59d244e612eb95ba8931cc99  ./drafts/draft-v10.md
+b7a5b6201240f8bf5be5dbaf0306315177445651086a2bfde8059f3eb6878bcc  ./drafts/draft-v11.md
 1f3f7be3fc65516dfed8957adbd7991d47ae0963897d03fd18677310cf8cc833  ./drafts/draft-v2.md
 977c889bc500ccfc7ebb9c970e4a8bd3c384e59a6835b4a84afa3d18574202ff  ./drafts/draft-v3.md
 4ce32378f6e5a4b093530e00572cddf583eb3fe52dce901e5b8697eb06b462c4  ./drafts/draft-v4.md
@@ -85,3 +86,16 @@ fb9375b93ffcfbda0c24892ab633e0b41a55a463814901a1c3538aaf18cc5f96  ./rounds/round
 98a09db9c7b73bdc0eb40d6b3e4ab24237d04ba394f2e5021982d357ffcd00d7  ./rounds/round-5/returns/conversation-export-r5-2026-09-01.json
 d2d148eeefef0941b3a24073902f106bd8c3f8da6840b8fcd2d44cfe23803153  ./rounds/round-5/returns/disposition-r5-2026-09-01.md
 5d249643b1efed47db01ec6586a889be29ca5175c35aa50ae9131601e4f0a7ae  ./rounds/round-5/returns/ledger-r5.csv
+37498b1a409eddd5d320386f21d43a22bcb84860cfd63152221420c616f747c2  ./rounds/round-6/DESIGN-R6.md
+51e0e12a817bfc208f8222280440ce6705d3d6e20b5f00b569163bc678a7c738  ./rounds/round-6/EXPECTATION-R6-withheld-during-the-round.md
+3a377a931a153de97d5aeb0f9adba981bbb0cebe44cac1b13bac98bc26dca448  ./rounds/round-6/PRE-COMMITMENT-R6.md
+9b2c95acaead87d2b957d4b914c9b629e82d68265eb5d63949276a2684bdf502  ./rounds/round-6/PROMPT-R6-A.md
+7523f31a6aa1cb113e1bb84d27c621dfcbc9c4be167aff0b322041517a9ac263  ./rounds/round-6/PROMPT-R6-B.md
+f66f94a81be229b53cbc6d53509a771fc1a5dba470338ded499c4a21850c4fdd  ./rounds/round-6/README.md
+e5a340b7313354006ce3e19b8e85e79d7a1840aa70ec5ec1014b31deb427221f  ./rounds/round-6/returns-A/STANDING-R6-2026-09-01.md
+011bc314afbb3ee90c2ca1000f2aafd7800f903456ec112a7e7cbf68da8fb190  ./rounds/round-6/returns-A/conversation-export-r6A.json
+ddacbea0605514d697e2a9dd77a818f1d3e6d2410ad25a96731314f6fa1b8716  ./rounds/round-6/returns-A/disposition-r6A-2026-09-01.md
+a3ee3a5ddc96f43fa443bb0c23f64ae685032f90a7059541b0956b9edbde1262  ./rounds/round-6/returns-A/ledger-r6A.csv
+cd1c63b1636e9f2173a86e36f2e8be9d6a558df350e464047cb6c00208a0236c  ./rounds/round-6/returns-B/conversation-export-r6B.json
+22b94fd683ca46c41e861eb7a7d1af7d29ff5120984bee4ccae6d5e1dbaea3ed  ./rounds/round-6/returns-B/disposition-r6B-2026-09-01.md
+8bf74966e81f75716a3984c238b3d3df94af936ca02aa93ee14119867a26341d  ./rounds/round-6/returns-B/ledger-r6B.csv
