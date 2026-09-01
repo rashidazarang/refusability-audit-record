@@ -12,6 +12,7 @@ c17a0502f74ed021ad51a7c3fcf83be36567bd6e7308f32abd2b2d000e896da0  ./control-run/
 e14adec11a4154889df92cf9c59aa1e8c3e6aab8abde1d8a2077b8ed2b013a24  ./control-run/returns/disposition-control-2026-08-29.md
 7cef3f78dde2d53c6a0c0ccd6ab4418e8698135f3a766504d005f3e768f85eea  ./control-run/returns/ledger-control.csv
 f7ec0205f8ca1d8362fc743e720cf3263acc7c4141dc34c18444fa9171a76b09  ./drafts/draft-v1.md
+ce1a5e4bee53ff42337bec3c923133c2a3196afa59d244e612eb95ba8931cc99  ./drafts/draft-v10.md
 1f3f7be3fc65516dfed8957adbd7991d47ae0963897d03fd18677310cf8cc833  ./drafts/draft-v2.md
 977c889bc500ccfc7ebb9c970e4a8bd3c384e59a6835b4a84afa3d18574202ff  ./drafts/draft-v3.md
 4ce32378f6e5a4b093530e00572cddf583eb3fe52dce901e5b8697eb06b462c4  ./drafts/draft-v4.md
@@ -19,7 +20,7 @@ f7ec0205f8ca1d8362fc743e720cf3263acc7c4141dc34c18444fa9171a76b09  ./drafts/draft
 baf29288843c38affee89a99bbaa1a227f4d9c63496ab7680efb12973365891a  ./drafts/draft-v6.md
 2a7c6219be73a5f1cb5501c3f09a575c4bd9eafbd6921214565eaaf23304b13f  ./drafts/draft-v7.md
 498108eb8dfc8abf3027485629ebe7caa62325848845ed8dde8e2ed631736a1e  ./drafts/draft-v8.md
-33fc6fd61799405f3e37159838642fc7b3f4d09d1435c9843e9a1ec00fe98902  ./drafts/draft-v9.md
+4a1d616b715b99550cf9494d3229a577b2a2af082a061e92893ae6708f30fac4  ./drafts/draft-v9.md
 f1664b69c0dbd52f378ecf66a7051eda1c3a6e03285112fa75d7b5e889268fd3  ./rounds/round-1/PRE-COMMITMENT.md
 b6b70314f52251a817a4ffd55b962c2abf213a422040827d9870a12d8a21ef40  ./rounds/round-1/PROMPT.md
 93a4684df99bac1c06767734eb73d34fb9f3dd508ff3ae8f158ae192cbbbbd66  ./rounds/round-1/README.md
@@ -74,3 +75,13 @@ fb455b7e918641b962476af8359cc726b19e520d192b36c14e736c7053317758  ./rounds/round
 1c99518357be5faecd52687f029548898339d088018174bd9efaaeb255bac670  ./rounds/round-4/returns/sweep-citations.md
 822f6e2a060e67668ded7a69fd0c956746a194fa12012ea45d000ef725eac9de  ./rounds/round-4/returns/sweep-mayo.md
 37eb97de5d3af17b7da78843bbebf7c1f38fa78e16f1688c6684e21b0bb3250d  ./rounds/round-4/returns/sweep-transparency.md
+44be06b6ef46c3720c6f2c1b8b1802d106f4acb341c64df8f907324686535639  ./rounds/round-5/CONTROL-LESSON.md
+149d3d9caa2d279afec28dccf10dc56076984762953fe6c3883003051edebf79  ./rounds/round-5/EXPECTATION-R5-withheld-during-the-round.md
+073de7227bbdd4b2cf86b194c0201ece05a4d04e3a8878a0a31f3cb7ec8cae22  ./rounds/round-5/FOR-THE-HUMAN-READER.md
+a4cc268aa6f46b435f65158fb902cdea82094de6da9ee2546a79c43d03afe860  ./rounds/round-5/PRE-COMMITMENT-R5.md
+349a0a3fbdcac3fe21a0d1712a7d3d629323154fcd1daf3ad45e792a3ebd3ca7  ./rounds/round-5/PROMPT-R5.md
+b029867a6e1a37ab1e2c720fde5533deae0ee686ba0896321ad9c8710671a833  ./rounds/round-5/README.md
+fb9375b93ffcfbda0c24892ab633e0b41a55a463814901a1c3538aaf18cc5f96  ./rounds/round-5/returns/STANDING-R5-2026-09-01.md
+98a09db9c7b73bdc0eb40d6b3e4ab24237d04ba394f2e5021982d357ffcd00d7  ./rounds/round-5/returns/conversation-export-r5-2026-09-01.json
+d2d148eeefef0941b3a24073902f106bd8c3f8da6840b8fcd2d44cfe23803153  ./rounds/round-5/returns/disposition-r5-2026-09-01.md
+5d249643b1efed47db01ec6586a889be29ca5175c35aa50ae9131601e4f0a7ae  ./rounds/round-5/returns/ledger-r5.csv
