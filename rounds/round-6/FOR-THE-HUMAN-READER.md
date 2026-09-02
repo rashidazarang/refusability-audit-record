@@ -6,7 +6,7 @@ waste your time and bias you toward the questions machines already asked.
 
 ## What you are being asked to do
 
-Read `draft-v12.md` (about 7,800 words, half an hour) and answer six questions.
+Read `draft-v13.md` (about 6,200 words, twenty-five minutes) and answer six questions.
 Four of them cannot be answered by anything else that has looked at this paper,
 and that is the whole reason you are being asked.
 
@@ -53,7 +53,9 @@ the standard as first issued. A correct locator was moved to a wrong one *by the
 mechanism built to remove errors*, and it was obeyed because it was specific.
 v11 restored the current numbering with an edition note, and v12 confirmed it against the 2023–24 IAASB Handbook with the paragraph numbers in view. §7 reports the mechanism.
 
-**And the round's corrections were only partly applied.** Of round 6's thirteen ordered corrections, v11 carried three in full; the rest were reconciled one by one against primary sources for v12. That is a finding about the pipeline, not the argument, and §7 and the draft notes say so.
+**And the round's corrections were only partly applied.** Of round 6's thirteen ordered corrections, v11 carried three in full; the rest were reconciled one by one against primary sources for v12.
+
+**Then the paper was rewritten by one reader, outside the arrangement.** v13 is not a machine-audited draft. It was produced from a single reading of v12 with the whole record in view, on the judgement that v12 was correct and read like a defence brief. Nothing in it is new evidence — every source, quotation and paragraph number is carried from v12, where it stands verified — but the *claim* is new: that the nine fields stop in four forms (eliminate, generalise, displace, condition), that the four share one property, and that the paper's own audit is the inspectable instance. That reading has been tested by no one. You are the test.
 
 ## The six questions
 
@@ -68,20 +70,21 @@ reported bluntly.
 minor revisions, major revisions, or reject — and the one sentence you would
 write to the editor.
 
-**3. Is §7 the best thing in the paper or an embarrassment?** The final section
-turns the argument on the paper's own process and reports, at length and now at
-about a third of the paper's length, that the audit arrangement which produced
-the paper does not discriminate — and that it also injected an error. One
-reading: this is the thesis demonstrated rather than asserted. Another: it is
-self-indulgent, it invites a referee to distrust everything upstream of it, and it
-belongs in a blog post. The author genuinely does not know which, and is too close
-to it to judge. If your answer is "cut it to a paragraph", say so.
+**3. Is §6 the best thing in the paper or an embarrassment?** The section turns
+the argument on the paper's own process: the audit arrangement did not
+discriminate, injected an error, and had its own outputs go unapplied — and its
+stated limitations were the generic form the paper indicts. One reading: this is
+the thesis demonstrated rather than asserted, in a record you can inspect.
+Another: it is self-indulgent, it invites a referee to distrust everything
+upstream of it, and it belongs in a blog post. The author is too close to it to
+judge. If your answer is "cut it to a paragraph", say so.
 
-**4. Is the central claim the right size?** The surviving claim is that an
-arrangement should state, *for itself and not generically*, which departures from
-its stated operation would leave its record unchanged. §3 concedes that the
-generic form is already mandatory in every audit report in the world. Is the gap
-between "generic" and "engagement-specific" a real contribution or a hair split?
+**4. Are the four forms real?** §4 claims the nine fields stop in exactly four
+ways — eliminate, generalise, displace, condition — and §5 offers one mechanism
+for why. Is the taxonomy carving something, or is it a tidy way of saying "nobody
+did it"? Is the mechanism (only the specific statement can be held against the
+discloser) an explanation or a just-so story? If you can name a field that
+doesn't fit, that is the most useful thing you could write.
 
 **5. Does §1's argument actually work?** It runs: Mayo has a rule for the case
 where severity cannot be computed; her rule needs to know whether a given
@@ -93,8 +96,8 @@ your disagreeing with the machine would be worth most.
 
 **6. Anything a reader would trip on.** Prose, structure, tone, a passage where
 you lost the thread. Especially: does the paper sound like it is trying to
-impress you? Six rounds of machine audit optimise for defensibility, and
-defensible prose is often unreadable.
+impress you? Six rounds of machine audit optimised the earlier drafts for defensibility;
+v13 was written to be read, and may have overcorrected.
 
 ## Five things you could check that the author could not
 

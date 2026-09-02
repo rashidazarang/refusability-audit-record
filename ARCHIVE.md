@@ -31,7 +31,8 @@ Browse: <https://archive.softwareheritage.org/swh:1:dir:dbabb977562e1331844f7870
 | + round 5, draft v10 | — | `swh:1:snp:87c0d824bee7d72e5d32b301d311952e9489ef5e` (ingested 2026-09-01T01:54Z, `visit_status: full`) |
 | + round 6 (two arms), draft v11 | 2460891 | `swh:1:snp:25d2ed85638356a6d701a43b894bcacd8520e9e3` (ingested 2026-09-01T21:23Z, `visit_status: full`) |
 | + reconciliation of round 6, draft v12 | 2461184 | `swh:1:snp:2a08fda10332c1c37847bdad6ba28154e8c0a2e2` (ingested 2026-09-02T02:1xZ, `visit_status: full`) |
-| + this row | requested after this commit | — |
+| + this row and the v12 snapshot | 2461185 | `swh:1:snp:8181e7e75f3dea8fd9f23ede867e393ee74771ad` (ingested 2026-09-02, `visit_status: full`) |
+| + draft v13 and the reading that produced it | requested after this commit | recorded in the next row when ingested |
 
 ## What the archive pins, and what it does not
 
