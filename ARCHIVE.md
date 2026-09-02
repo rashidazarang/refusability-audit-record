@@ -29,8 +29,9 @@ Browse: <https://archive.softwareheritage.org/swh:1:dir:dbabb977562e1331844f7870
 | + round 4, drafts v6–v8 | 2457080 | `swh:1:snp:63aab98b6061ebb410a1b1929f7e18d2f9cb19e5` (ingested 2026-08-29, `visit_status: full`) |
 | + control run (act 10), draft v9 | 2458822 | `swh:1:snp:30e2d9578980e12ae9daff5a6e5d2dc82e2efacb` (ingested 2026-08-30, `visit_status: full`) |
 | + round 5, draft v10 | — | `swh:1:snp:87c0d824bee7d72e5d32b301d311952e9489ef5e` (ingested 2026-09-01T01:54Z, `visit_status: full`) |
-| + round 6 (two arms), draft v11 | — | `swh:1:snp:25d2ed85638356a6d701a43b894bcacd8520e9e3` (ingested 2026-09-01T21:23Z, `visit_status: full`) |
-| + reconciliation of round 6, draft v12 | requested after this commit | see the next row once ingested |
+| + round 6 (two arms), draft v11 | 2460891 | `swh:1:snp:25d2ed85638356a6d701a43b894bcacd8520e9e3` (ingested 2026-09-01T21:23Z, `visit_status: full`) |
+| + reconciliation of round 6, draft v12 | 2461184 | `swh:1:snp:2a08fda10332c1c37847bdad6ba28154e8c0a2e2` (ingested 2026-09-02T02:1xZ, `visit_status: full`) |
+| + this row | requested after this commit | — |
 
 ## What the archive pins, and what it does not
 
